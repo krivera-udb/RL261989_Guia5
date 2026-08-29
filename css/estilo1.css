@@ -1,0 +1,13 @@
+body {
+    position: relative;
+}
+
+div {
+    position: absolute;
+}
+
+#diez_de_diamantes  { left: 350px; top: 100px; z-index: 1; }
+#sota_de_diamantes  { left: 365px; top: 115px; z-index: 2; }
+#reina_de_diamantes { left: 380px; top: 130px; z-index: 3; }
+#rey_de_diamantes   { left: 395px; top: 145px; z-index: 4; }
+#as_de_diamantes    { left: 410px; top: 160px; z-index: 5; }
